@@ -14,4 +14,4 @@ A lightweight Python project designed to process, validate, and manage multiple 
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/salzal03/url-checker.git]
+   git clone [https://github.com/salzal03/YOUR-REPO-NAME.git]
