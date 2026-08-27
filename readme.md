@@ -10,8 +10,3 @@ A lightweight Python project designed to process, validate, and manage multiple 
 ## 🛠️ Tech Stack
 * **Language:** Python 3.x
 * **Core Modules:** Built-in Python modules
-
-## 🚀 How to Run
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/salzal03/YOUR-REPO-NAME.git]
